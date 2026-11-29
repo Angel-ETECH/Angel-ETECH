@@ -10,36 +10,39 @@
 
 <h2><img src="./assets/retro/anchor.png" alt="Sobre mí" width="350"></h2>
 
-Soy Angel Gonzales, ingeniero de software. Desarrollo **aplicaciones web, herramientas de automatización y proyectos con inteligencia artificial**, desde la lógica y los datos hasta la interfaz. Me interesa la accesibilidad web y construir sistemas que simplifiquen el trabajo diario.
+<p><img src="./assets/retro/perfil.png" alt="Soy Angel Gonzales, ingeniero de software. Construyo aplicaciones y herramientas desde la lógica y los datos hasta la interfaz, con especial interés en la accesibilidad web. Desarrollo web, automatización e IA." width="100%"></p>
 
 <h2><img src="./assets/retro/map.png" alt="Mapa de proyectos" width="350"></h2>
 
-### Aplicaciones y sistemas
+<h3><img src="./assets/retro/sistemas.png" alt="Aplicaciones y sistemas" width="100%"></h3>
 
-- **[AccesoQA](https://github.com/Angel-ETECH/AccesoQA)** · Auditorías de accesibilidad web con Playwright y axe-core, historial de hallazgos e informes HTML y JSON.
-- **[VendeFácil](https://portafolio-web-angel-vert.vercel.app/#proyecto-vendefacil)** · Marketplace para que negocios locales creen su tienda, publiquen productos y reciban consultas por WhatsApp.
-- **[Horarios Next Level](https://github.com/Angel-ETECH/Horarios-NextLevel)** · Gestión de horarios, docentes y aulas con consulta pública y exportación.
-- **[AGATA & JARVIS](https://github.com/Angel-ETECH/AGATA-JARVIS-V2)** · Asistente de escritorio con conversación por voz, análisis de pantalla y automatización.
+<p><a href="https://github.com/Angel-ETECH/AccesoQA"><img src="./assets/retro/accesoqa.png" alt="AccesoQA. Auditorías de accesibilidad web, historial de hallazgos e informes HTML y JSON." width="100%"></a></p>
 
-### Sitios web y juegos
+<p><a href="https://portafolio-web-angel-vert.vercel.app/#proyecto-vendefacil"><img src="./assets/retro/vendefacil.png" alt="VendeFácil. Marketplace para negocios locales, con tiendas, catálogo y consultas por WhatsApp." width="100%"></a></p>
 
-- **[Tutti Frutti](https://tutti-frutti-ag-codelab.vercel.app/)** · Juego multijugador de palabras con salas y rondas por categorías.
-- **[Samavel Resort](https://samavel-resort.pages.dev/)** · Sitio para un centro recreativo en Pucallpa con galería, ubicación y consultas por WhatsApp.
-- **[Globifiestas](https://globifiestas-vip.pages.dev/)** · Demo para un negocio de fiestas infantiles con catálogo, galería y formulario de cotización.
-- **[Sazón de Oro](https://portafolio-web-angel-vert.vercel.app/#proyecto-sazon)** · Sitio para una pollería con menú, categorías y promociones.
+<p><a href="https://github.com/Angel-ETECH/Horarios-NextLevel"><img src="./assets/retro/next-level.png" alt="Horarios Next Level. Gestión de horarios, docentes y aulas con consulta pública y exportación." width="100%"></a></p>
 
-[Explorar todos mis repositorios ↗](https://github.com/Angel-ETECH?tab=repositories)
+<p><a href="https://github.com/Angel-ETECH/AGATA-JARVIS-V2"><img src="./assets/retro/agata.png" alt="AGATA &amp; JARVIS. Asistente de escritorio con voz, análisis de pantalla y automatización." width="100%"></a></p>
+
+<h3><img src="./assets/retro/sitios.png" alt="Sitios web y juegos" width="100%"></h3>
+
+<p><a href="https://tutti-frutti-ag-codelab.vercel.app/"><img src="./assets/retro/tutti-frutti.png" alt="Tutti Frutti. Juego multijugador de palabras con salas y rondas por categorías." width="100%"></a></p>
+
+<p><a href="https://samavel-resort.pages.dev/"><img src="./assets/retro/samavel.png" alt="Samavel Resort. Sitio de un centro recreativo en Pucallpa, con galería, ubicación y WhatsApp." width="100%"></a></p>
+
+<p><a href="https://globifiestas-vip.pages.dev/"><img src="./assets/retro/globifiestas.png" alt="Globifiestas. Demo para fiestas infantiles con catálogo, galería y formulario de cotización." width="100%"></a></p>
+
+<p><a href="https://portafolio-web-angel-vert.vercel.app/#proyecto-sazon"><img src="./assets/retro/sazon.png" alt="Sazón de Oro. Sitio para una pollería con menú, categorías y promociones." width="100%"></a></p>
+
+<p><a href="https://github.com/Angel-ETECH?tab=repositories"><img src="./assets/retro/repositorios.png" alt="Explorar todos mis repositorios" width="100%"></a></p>
 
 <h2><img src="./assets/retro/chest.png" alt="Inventario técnico" width="350"></h2>
 
-- **Lenguajes** · PHP, JavaScript, TypeScript, Python, Java y SQL.
-- **Desarrollo web** · HTML, CSS, Laravel, Blade, Alpine.js, React, Node.js, Astro, Flask y Tailwind CSS.
-- **Datos y herramientas** · MySQL, SQLite, Git, GitHub, Vite y VS Code.
-- **Automatización, IA y escritorio** · Playwright, axe-core, Gemini API, TensorFlow y PyQt6.
+<p><img src="./assets/retro/tecnologias.png" alt="Lenguajes: PHP, JavaScript, TypeScript, Python, Java y SQL. Desarrollo web: HTML, CSS, Laravel, Blade, Alpine.js, React, Node.js, Astro, Flask y Tailwind CSS. Datos y herramientas: MySQL, SQLite, Git, GitHub, Vite y VS Code. Automatización, IA y escritorio: Playwright, axe-core, Gemini API, TensorFlow y PyQt6." width="100%"></p>
 
 <h2><img src="./assets/retro/signal.png" alt="AG CodeLab" width="350"></h2>
 
-Comparto contenido sobre programación y tecnología en AG CodeLab.
+<p><img src="./assets/retro/codelab.png" alt="Videos sobre programación y tecnología" width="100%"></p>
 
 <p>
   <a href="https://www.tiktok.com/@ag.codelab"><img src="./assets/retro/tiktok.png" alt="TikTok" width="104" height="36"></a>
