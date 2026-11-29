@@ -1,64 +1,48 @@
-<!-- Perfil visual: editar paneles en assets/*.svg. -->
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/209371192?v=4&amp;s=192" width="96" height="96" alt="Avatar de GitHub de Angel Gonzales">
+</p>
 
-<p align="center"><img src="./assets/banner-angel-gonzales.gif" width="100%" alt="Angel Gonzales — banner anime animado en cian y magenta"></p>
+<h1 align="center">Angel Gonzales</h1>
 
-<img src="./assets/01-intro.svg" width="100%" alt="Hola, soy Angel Gonzales. Frontend, Backend y AI Developer.">
+<p align="center">
+  <strong>Ingeniero de software</strong><br>
+  Desarrollo web · Automatización · Inteligencia artificial
+</p>
 
-<p align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=00E4EF&amp;background=050916&amp;center=true&amp;vCenter=true&amp;width=1000&amp;height=55&amp;lines=Frontend+%2F+Backend+%2F+AI+Developer;Laravel+%2B+Python+%2B+JavaScript;Building+Real+World+Projects" width="100%" alt="Frontend, Backend y AI Developer — Laravel, Python y JavaScript"></p>
+<p align="center">
+  <a href="https://portafolio-web-angel-vert.vercel.app/">Portafolio</a> ·
+  <a href="https://www.linkedin.com/in/angelxc-gonzales">LinkedIn</a> ·
+  <a href="mailto:aagcodelab@gmail.com">Correo</a>
+</p>
 
-<img src="./assets/02-about.svg" width="100%" alt="Sobre mí: desarrollo web, automatización e Inteligencia Artificial.">
+## Sobre mí
 
-<img src="./assets/03-focus.svg" width="100%" alt="Enfoque profesional: aplicaciones responsivas, backend e interfaces.">
+Desarrollo aplicaciones web completas con Laravel y JavaScript, desde la base de datos y la lógica del sistema hasta la interfaz. También construyo herramientas con Python para automatizar tareas e integrar inteligencia artificial en flujos de trabajo.
 
-<img src="./assets/04-stack.svg" width="100%" alt="Tecnologías: HTML, CSS, JavaScript, PHP, Laravel, Python, Java, MySQL, Flask, TensorFlow, Git, GitHub y VS Code.">
+Me interesan la accesibilidad web, las interfaces adaptables y los sistemas que ayudan a negocios y equipos a gestionar su trabajo diario.
 
-<img src="./assets/05-learning.svg" width="100%" alt="Aprendiendo Laravel, Python, Inteligencia Artificial y desarrollo backend.">
+## Proyectos destacados
 
-<img src="./assets/06-projects.svg" width="100%" alt="Proyectos destacados">
+| Proyecto | Qué hace |
+| --- | --- |
+| [AccesoQA](https://github.com/Angel-ETECH/AccesoQA) | Audita la accesibilidad de páginas y flujos web con Playwright y axe-core. Registra hallazgos y exporta informes en HTML y JSON. |
+| [VendeFácil](https://portafolio-web-angel-vert.vercel.app/#proyecto-vendefacil) | Marketplace donde negocios locales pueden crear tiendas, publicar productos y recibir consultas por WhatsApp. |
+| [Horarios Next Level](https://github.com/Angel-ETECH/Horarios-NextLevel) | Sistema para coordinar horarios, docentes y aulas, con consulta pública y exportación de horarios. |
+| [AGATA & JARVIS](https://github.com/Angel-ETECH/AGATA-JARVIS-V2) | Asistente de escritorio en Python que combina conversación por voz, análisis de pantalla y automatización de tareas. |
+| [Tutti Frutti](https://tutti-frutti-ag-codelab.vercel.app/) | Juego multijugador de palabras con salas y rondas por categorías. |
+| [Samavel Resort](https://samavel-resort.pages.dev/) | Sitio de un centro recreativo en Pucallpa con galería, ubicación y consultas por WhatsApp. |
+| [Globifiestas](https://globifiestas-vip.pages.dev/) | Demo para un negocio de fiestas infantiles con catálogo de servicios, galería y formulario de cotización. |
+| [Sazón de Oro](https://portafolio-web-angel-vert.vercel.app/#proyecto-sazon) | Sitio para una pollería con menú, categorías y promociones en una interfaz adaptable a móviles. |
 
-<img src="./assets/project-vendefacil.svg" width="100%" alt="VendeFácil: marketplace con funcionalidades para vendedores y clientes.">
+[Ver todos mis repositorios](https://github.com/Angel-ETECH?tab=repositories)
 
-<a href="https://portafolio-web-angel-vert.vercel.app/"><img src="./assets/project-portfolio.svg" width="100%" alt="Visitar mi portfolio web"></a>
+## Tecnologías
 
-<img src="./assets/project-ai.svg" width="100%" alt="Proyectos con Python, automatización e Inteligencia Artificial.">
+- **Lenguajes** · PHP, JavaScript, TypeScript, Python, Java y SQL.
+- **Desarrollo web** · HTML, CSS, Laravel, Blade, Alpine.js, React, Node.js, Astro, Flask y Tailwind CSS.
+- **Datos y herramientas** · MySQL, SQLite, Git, GitHub, Vite y VS Code.
+- **Automatización, IA y escritorio** · Playwright, axe-core, Gemini API, TensorFlow y PyQt6.
 
-<img src="./assets/07-stats.svg" width="100%" alt="Actividad en GitHub">
+## AG CodeLab
 
-<img src="./assets/07-streak.svg" width="100%" alt="Constancia y contribuciones — estadísticas con fecha de actualización">
-
-
-
-<img src="./assets/08-contact.svg" width="100%" alt="Conectemos: GitHub, LinkedIn y portfolio">
-
-<a href="https://github.com/Angel-ETECH"><img src="./assets/contact-github.svg" width="100%" alt="Abrir github"></a>
-
-<a href="https://www.linkedin.com/in/angelxc-gonzales"><img src="./assets/contact-linkedin.svg" width="100%" alt="Abrir linkedin"></a>
-
-<a href="https://portafolio-web-angel-vert.vercel.app/"><img src="./assets/contact-portfolio.svg" width="100%" alt="Abrir portfolio"></a>
-
-<img src="./assets/09-footer.svg" width="100%" alt="Turning ideas into real applications — Angel Gonzales">
-
-<details>
-<summary>Leer presentación en texto</summary>
-
-## Angel Gonzales
-
-Desarrollador de software enfocado en aplicaciones web, backend, automatización e Inteligencia Artificial. Me gusta aprender construyendo proyectos y mejorándolos paso a paso.
-
-### Enfoque y tecnologías
-
-Desarrollo aplicaciones responsivas, paneles administrativos y flujos de usuario con Laravel, PHP, MySQL y JavaScript. También sigo aprendiendo Python, arquitectura web y Machine Learning.
-
-Herramientas: HTML, CSS, JavaScript, PHP, Laravel, Python, Java, MySQL, Flask, TensorFlow, Git, GitHub y VS Code.
-
-### Proyectos
-
-- **VendeFácil:** marketplace enfocado en comercio digital, tiendas, vendedores y clientes.
-- **[Portfolio Web](https://portafolio-web-angel-vert.vercel.app/):** mis proyectos y habilidades técnicas.
-- **Python e IA:** exploración de automatización y herramientas inteligentes aplicadas a soluciones prácticas.
-
-### Contacto
-
-[GitHub](https://github.com/Angel-ETECH) · [LinkedIn](https://www.linkedin.com/in/angelxc-gonzales) · [Portfolio](https://portafolio-web-angel-vert.vercel.app/)
-
-</details>
+Comparto contenido sobre programación y tecnología en [TikTok](https://www.tiktok.com/@ag.codelab). También puedes encontrarme en [Instagram](https://www.instagram.com/adrhi.gun/) y [Facebook](https://www.facebook.com/profile.php?id=61594709259034).
