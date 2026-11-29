@@ -1,62 +1,50 @@
 <p align="center">
-  <img src="./assets/editorial/angel-gonzales.webp" alt="Angel Gonzales, ingeniero de software" width="100%">
+  <img src="./assets/retro/horizonte.png" alt="Angel Gonzales · Ingeniero de software. Ilustración en pixel art de un velero al atardecer." width="100%">
 </p>
 
 <p align="center">
-  <strong><a href="https://portafolio-web-angel-vert.vercel.app/">Portafolio ↗</a></strong>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/angelxc-gonzales">LinkedIn ↗</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:aagcodelab@gmail.com">Correo</a>
+  <a href="https://portafolio-web-angel-vert.vercel.app/"><img src="./assets/retro/portafolio.png" alt="Portafolio" width="104" height="36"></a>
+  <a href="https://www.linkedin.com/in/angelxc-gonzales"><img src="./assets/retro/linkedin.png" alt="LinkedIn" width="104" height="36"></a>
+  <a href="mailto:aagcodelab@gmail.com"><img src="./assets/retro/correo.png" alt="Correo" width="104" height="36"></a>
 </p>
 
-Desarrollo **aplicaciones web, herramientas de automatización y proyectos con inteligencia artificial**. Trabajo desde la lógica del sistema y los datos hasta la interfaz, con especial interés en la accesibilidad web y en herramientas que simplifican el trabajo diario.
+<h2><img src="./assets/retro/anchor.png" alt="Sobre mí" width="350"></h2>
 
-## Proyectos destacados
+Soy Angel Gonzales, ingeniero de software. Desarrollo **aplicaciones web, herramientas de automatización y proyectos con inteligencia artificial**, desde la lógica y los datos hasta la interfaz. Me interesa la accesibilidad web y construir sistemas que simplifiquen el trabajo diario.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/editorial/accesoqa.webp" alt="Panel de auditorías de AccesoQA en escritorio y móvil" width="100%"><br>
-      <strong><a href="https://github.com/Angel-ETECH/AccesoQA">AccesoQA ↗</a></strong><br>
-      Auditorías de accesibilidad web con historial e informes en HTML y JSON.
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/editorial/vendefacil.webp" alt="Catálogo y tienda de VendeFácil en escritorio y móvil" width="100%"><br>
-      <strong><a href="https://portafolio-web-angel-vert.vercel.app/#proyecto-vendefacil">VendeFácil ↗</a></strong><br>
-      Marketplace para que negocios locales creen su tienda, publiquen productos y reciban consultas por WhatsApp.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/editorial/nextlevel.webp" alt="Pantalla de consulta de horarios académicos de Next Level" width="100%"><br>
-      <strong><a href="https://github.com/Angel-ETECH/Horarios-NextLevel">Horarios Next Level ↗</a></strong><br>
-      Gestión de horarios, docentes y aulas con consulta pública y exportación.
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/editorial/samavel.webp" alt="Portada del sitio de Samavel Resort" width="100%"><br>
-      <strong><a href="https://samavel-resort.pages.dev/">Samavel Resort ↗</a></strong><br>
-      Sitio de un centro recreativo en Pucallpa, con galería, ubicación y consultas por WhatsApp.
-    </td>
-  </tr>
-</table>
+<h2><img src="./assets/retro/map.png" alt="Mapa de proyectos" width="350"></h2>
 
-### Más proyectos
+### Aplicaciones y sistemas
 
-- [AGATA & JARVIS](https://github.com/Angel-ETECH/AGATA-JARVIS-V2) · Asistente de escritorio con conversación por voz, análisis de pantalla y automatización.
-- [Tutti Frutti](https://tutti-frutti-ag-codelab.vercel.app/) · Juego multijugador de palabras con salas y rondas por categorías.
-- [Globifiestas](https://globifiestas-vip.pages.dev/) · Demo para un negocio de fiestas infantiles con catálogo, galería y formulario de cotización.
-- [Sazón de Oro](https://portafolio-web-angel-vert.vercel.app/#proyecto-sazon) · Sitio para una pollería con menú, categorías y promociones.
+- **[AccesoQA](https://github.com/Angel-ETECH/AccesoQA)** · Auditorías de accesibilidad web con Playwright y axe-core, historial de hallazgos e informes HTML y JSON.
+- **[VendeFácil](https://portafolio-web-angel-vert.vercel.app/#proyecto-vendefacil)** · Marketplace para que negocios locales creen su tienda, publiquen productos y reciban consultas por WhatsApp.
+- **[Horarios Next Level](https://github.com/Angel-ETECH/Horarios-NextLevel)** · Gestión de horarios, docentes y aulas con consulta pública y exportación.
+- **[AGATA & JARVIS](https://github.com/Angel-ETECH/AGATA-JARVIS-V2)** · Asistente de escritorio con conversación por voz, análisis de pantalla y automatización.
 
-[Ver todos mis repositorios ↗](https://github.com/Angel-ETECH?tab=repositories)
+### Sitios web y juegos
 
-## Tecnologías
+- **[Tutti Frutti](https://tutti-frutti-ag-codelab.vercel.app/)** · Juego multijugador de palabras con salas y rondas por categorías.
+- **[Samavel Resort](https://samavel-resort.pages.dev/)** · Sitio para un centro recreativo en Pucallpa con galería, ubicación y consultas por WhatsApp.
+- **[Globifiestas](https://globifiestas-vip.pages.dev/)** · Demo para un negocio de fiestas infantiles con catálogo, galería y formulario de cotización.
+- **[Sazón de Oro](https://portafolio-web-angel-vert.vercel.app/#proyecto-sazon)** · Sitio para una pollería con menú, categorías y promociones.
+
+[Explorar todos mis repositorios ↗](https://github.com/Angel-ETECH?tab=repositories)
+
+<h2><img src="./assets/retro/chest.png" alt="Inventario técnico" width="350"></h2>
 
 - **Lenguajes** · PHP, JavaScript, TypeScript, Python, Java y SQL.
 - **Desarrollo web** · HTML, CSS, Laravel, Blade, Alpine.js, React, Node.js, Astro, Flask y Tailwind CSS.
 - **Datos y herramientas** · MySQL, SQLite, Git, GitHub, Vite y VS Code.
 - **Automatización, IA y escritorio** · Playwright, axe-core, Gemini API, TensorFlow y PyQt6.
 
-## AG CodeLab
+<h2><img src="./assets/retro/signal.png" alt="AG CodeLab" width="350"></h2>
 
-Comparto contenido sobre programación y tecnología. [TikTok](https://www.tiktok.com/@ag.codelab) · [Instagram](https://www.instagram.com/adrhi.gun/) · [Facebook](https://www.facebook.com/profile.php?id=61594709259034)
+Comparto contenido sobre programación y tecnología en AG CodeLab.
+
+<p>
+  <a href="https://www.tiktok.com/@ag.codelab"><img src="./assets/retro/tiktok.png" alt="TikTok" width="104" height="36"></a>
+  <a href="https://www.instagram.com/adrhi.gun/"><img src="./assets/retro/instagram.png" alt="Instagram" width="104" height="36"></a>
+  <a href="https://www.facebook.com/profile.php?id=61594709259034"><img src="./assets/retro/facebook.png" alt="Facebook" width="104" height="36"></a>
+</p>
+
+<!-- Brand glyphs by Font Awesome Free (https://fontawesome.com/license/free). -->
